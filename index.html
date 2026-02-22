@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerHub | Job Portal & Preparation</title>
+    <meta name="description"
+        content="The ultimate destination for job hunting and career preparation. Master DSA, Aptitude, and Interview patterns for top tech companies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dark-theme">
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo" onclick="navigateTo('home')">
+                    <span class="logo-icon">CH</span>
+                    <span class="logo-text">Career<span>Hub</span></span>
+                </div>
+                <div class="nav-links">
+                    <a href="#" onclick="navigateTo('home')" class="nav-item active">Home</a>
+                    <a href="#" onclick="navigateTo('jobs')" class="nav-item">Jobs</a>
+                    <a href="#" onclick="navigateTo('prepare')" class="nav-item">Prepare</a>
+                    <a href="#" onclick="navigateTo('hiring')" class="nav-item">Hiring</a>
+                    <a href="#" onclick="navigateTo('dsa')" class="nav-item">DSA Sheet</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="btn btn-outline">Login</button>
+                    <button class="btn btn-primary">Sign Up</button>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i data-lucide="menu"></i>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main id="main-content">
+            <!-- Dynamic content will be injected here -->
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-info">
+                    <div class="logo">
+                        <span class="logo-icon">CH</span>
+                        <span class="logo-text">Career<span>Hub</span></span>
+                    </div>
+                    <p>Empowering the next generation of tech leaders with the best resources for jobs and preparation.
+                    </p>
+                </div>
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4>Platform</h4>
+                        <a href="#">Jobs</a>
+                        <a href="#">Practice</a>
+                        <a href="#">DSA Sheet</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Preparation</h4>
+                        <a href="#">Aptitude</a>
+                        <a href="#">Technical</a>
+                        <a href="#">HR Interview</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#">About Us</a>
+                        <a href="#">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CareerHub. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Lucide icons initialization
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
